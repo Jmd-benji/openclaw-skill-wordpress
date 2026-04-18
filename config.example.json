@@ -1,0 +1,8 @@
+{
+  "wordpress": {
+    "url": "https://example.com",
+    "username": "admin",
+    "app_password": "xxxx xxxx xxxx xxxx xxxx xxxx",
+    "timeout": 30
+  }
+}

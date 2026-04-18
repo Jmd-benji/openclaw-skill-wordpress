@@ -1,0 +1,8 @@
+# Credentials — NE JAMAIS COMMIT
+config.json
+
+# Logs
+.wordpress.log
+
+# OS
+.DS_Store
